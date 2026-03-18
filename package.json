@@ -1,0 +1,40 @@
+{
+  "name": "mcp-skatteetaten",
+  "version": "0.1.0",
+  "description": "A comprehensive MCP server for Skatteetaten (Norwegian Tax Administration) APIs",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-skatteetaten": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "skatteetaten",
+    "norway",
+    "tax",
+    "skattemelding",
+    "folkeregisteret",
+    "maskinporten"
+  ],
+  "author": "bambinobino",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.1",
+    "jsonwebtoken": "^9.0.2",
+    "node-jose": "^2.2.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/node": "^22.13.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
